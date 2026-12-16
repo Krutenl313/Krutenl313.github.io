@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kruten Lohar, IT graduate</title>
+<link rel="icon" type="image/png" href="assets/img1.png">
+<meta name="claude:search" content="A personal developer portfolio template with an introduction, about section, project folders, a tech stack, strengths, a viewable resume and contact links, in a blue and marigold style with light and dark modes.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=VT323&family=JetBrains+Mono:wght@500;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><a href="#about">About</a><a href="#work">Work</a><a href="#strengths">Strengths</a><a href="#contact">Contact</a></nav>
+<main>
+<section class="hero">
+<div class="fw"><button class="flip" aria-pressed="false" aria-label="Flip the photo card to see my status" onclick="this.setAttribute('aria-pressed',this.getAttribute('aria-pressed')!=='true')"><span class="in"><span class="face"><img src="assets/img2.jpg" alt="Kruten Lohar"><em style="left:10px;right:auto">Hello 👋</em></span><span class="face back"><img src="assets/img3.png" alt=""><strong>Status</strong>🎮 Professional gamer, amateur developer.</span></span></button><a class="works" href="#work">selected works ↓</a></div>
+<div>
+<p class="badge">Open to opportunities</p>
+<h1>Hi, I’m Kruten Lohar. I turn ideas into working code.</h1>
+<p class="lead">IT graduate in Mumbai, India. Open to new opportunities.</p>
+<a class="btn" href="#work">See my work</a><button class="btn alt" id="copy">Copy my email</button><a class="btn" href="https://www.linkedin.com/in/kruten-lohar-458783320/" target="_blank" rel="noopener">LinkedIn</a>
+<p><button class="btn" id="peek">My resume</button><span class="hint">← take a peek</span></p>
+</div>
+<pre class="code" aria-label="Profile written as code"><u></u><u></u><u></u>
+const me = {
+  city: <b>"Mumbai"</b>,
+  writes: [<b>"Python"</b>,
+           <b>"TypeScript"</b>],
+  builds: <b>"web apps"</b>,
+  openToWork: <b>true</b>
+};</pre>
+</section>
+<section id="about">
+<h2>About me</h2>
+<div class="grid">
+<div class="box">I’m a B.E. Information Technology graduate who enjoys problem solving and building practical projects, with an interest in AI/ML, data analysis and front-end development.</div>
+<div class="box"><h3>Education</h3>B.E. in Information Technology, Thakur College of Engineering and Technology. CGPA 7.56</div>
+</div>
+</section>
+<section id="work">
+<h2>Selected work</h2>
+<p>Pick a folder to see what’s inside.</p>
+<div class="grid">
+<button class="folder" data-f="ml" aria-expanded="false"><i></i><i></i><span><b>Machine learning</b>2 projects</span></button>
+<button class="folder" data-f="app" aria-expanded="false"><i></i><i></i><span><b>Programs</b>1 project</span></button>
+<button class="folder" data-f="web" aria-expanded="false"><i></i><i></i><span><b>Full stack</b>1 project</span></button>
+</div>
+<div class="grid" style="margin-top:22px">
+<article data-g="ml" hidden class="box"><h3>ALS detection</h3><p>Machine learning on speech features to detect ALS, using MFCC, SVM, Random Forest and neural networks, with a Python and FastAPI backend.</p><a href="https://github.com/Krutenl313">View on GitHub</a></article>
+<article data-g="ml" hidden class="box"><h3>Stock prediction</h3><p>Stock prediction with a support vector machine, written in Python.</p><a href="https://github.com/Krutenl313/stock-prediction-using-svm">View code</a></article>
+<article data-g="web" hidden class="box"><h3>Bookstore management system</h3><p>A MERN e-commerce platform with secure sign-in, book browsing, a shopping cart and order placement. Built with MongoDB, Express.js, React, Node.js and Tailwind CSS.</p></article>
+<article data-g="app" hidden class="box"><h3>Shopping cart</h3><p>A simple shopping cart program.</p><a href="https://github.com/Krutenl313/shopping-cart-program">View code</a></article>
+</div>
+</section>
+<section id="strengths">
+<h2>Strengths</h2>
+<div class="grid">
+<div class="box"><h3>Communication</h3>I have great communication skills.</div>
+<div class="box"><h3>Eager to learn</h3>I’m always keen to pick up new skills.</div>
+<div class="box"><h3>Adaptable</h3>I adapt easily to changes.</div>
+<div class="box"><h3>Problem solving</h3>I break problems into smaller, solvable steps.</div>
+<div class="box"><h3>Attention to detail</h3>I check the small things before calling work done.</div>
+<div class="box"><h3>Debugging</h3>I trace bugs patiently to their cause.</div>
+<div class="box"><h3>Creativity</h3>I like finding fresh ways to build things.</div>
+</div>
+</section>
+<section>
+<h2>Tech I use</h2>
+<h3>Languages</h3><p class="tags"><em><img src="assets/img4.svg" alt="">Python</em><em><img src="assets/img5.svg" alt="">JavaScript</em><em><img src="assets/img6.svg" alt="">TypeScript</em></p>
+<h3>Frontend</h3><p class="tags"><em><img src="assets/img7.svg" alt="">HTML</em><em><img src="assets/img8.svg" alt="">CSS</em><em><img src="assets/img9.svg" alt="">React</em></p>
+<h3>Backend</h3><p class="tags"><em><img src="assets/img10.svg" alt="">MongoDB</em><em><img src="assets/img11.svg" alt="">MySQL</em></p>
+<h3>Tools</h3><p class="tags"><em><img src="assets/img12.svg" alt="">Git</em><em><img src="assets/img13.svg" alt="">GitHub</em><em><img src="assets/img14.svg" alt="">Linux</em><em><img src="assets/img15.svg" alt="">AWS</em></p>
+</section>
+</main>
+<dialog id="cv" aria-label="Resume"><form method="dialog"><button class="btn">Close</button></form><img alt="Resume page" style="display:block;width:100%" src="assets/img16.jpg"></dialog>
+<footer id="contact">
+<h2>Get in touch</h2>
+<p>Open to opportunities. I’m looking for internships and entry-level software roles, so say hi!</p>
+<div class="contacts">
+<a href="mailto:krutu223@gmail.com">✉️<b>Email</b>krutu223@gmail.com</a>
+<a href="tel:+919324701858">📞<b>Phone</b>+91 93247 01858</a>
+<a href="https://github.com/Krutenl313" target="_blank" rel="noopener">💻<b>GitHub</b>Krutenl313</a>
+<a href="https://www.linkedin.com/in/kruten-lohar-458783320/" target="_blank" rel="noopener">🤝<b>LinkedIn</b>Kruten Lohar</a>
+</div>
+<p>📍 Mumbai, India</p>
+<p><strong id="clock"></strong></p>
+<a class="btn" href="mailto:krutu223@gmail.com">Email me</a>
+
+<div style="text-align:center;margin-top:36px;padding-top:26px;border-top:1px solid #ffffff40"><img src="assets/img3.png" alt="Pixel portrait of Kruten Lohar" style="display:block;width:96px;height:96px;border-radius:50%;margin:0 auto 10px"><strong>Kruten Lohar</strong><br>Software Developer, Mumbai, IN</div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
